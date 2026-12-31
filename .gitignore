@@ -1,0 +1,8 @@
+bin/
+obj/
+.vs/
+*.user
+LocalPaths.props
+dist/
+dev/
+.DS_Store

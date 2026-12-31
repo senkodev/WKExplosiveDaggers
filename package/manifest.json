@@ -1,0 +1,10 @@
+{
+  "name": "ExplosiveDaggers",
+  "version_number": "1.0.0",
+  "website_url": "https://github.com/senkodev/WKExplosiveDaggers",
+  "description": "Adds an Explosive Daggers mode for CiCi's Mod, based on the Devil Daggers from Nebulaetrix's mutators",
+  "dependencies": [
+    "BepInEx-BepInExPack-5.4.2305",
+    "CiCisMods-CiCisTrinketAndBindingFramework-2.2.6"
+  ]
+}
